@@ -1,0 +1,296 @@
+/* Centrage et mise en page du Hero */
+.hero {
+  text-align: center;
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 36px 24px 20px;
+}
+
+.hero h1 {
+  font-size: 2rem;
+  margin-bottom: 16px;
+}
+
+.hero-img {
+  width: 240px;
+  height: 150px;
+  object-fit: cover;
+  border-radius: 8px;
+  display: block;
+  margin: 0 auto 16px;
+}
+
+.hero p {
+  font-size: 1rem;
+  line-height: 1.5;
+}
+
+/* Centrage et espacement de la section Mission */
+.mission {
+  text-align: center;
+  max-width: 850px;
+  margin: 0 auto;
+  padding: 20px 24px 28px;
+}
+
+.mission h2 {
+  font-size: 1.5rem;
+  margin-bottom: 10px;
+}
+
+.mission p {
+  font-size: 0.98rem;
+  line-height: 1.6;
+}
+
+/* Grille des cartes plus large et équilibrée */
+.cards-container {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(240px, 1fr));
+  gap: 28px;
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 20px 24px 48px;
+}
+
+.card {
+  background-color: #f8fafc;
+  color: #0f172a;
+  border: 1px solid #e2e8f0;
+  border-radius: 10px;
+  padding: 18px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  min-height: 250px;
+}
+
+.card-img {
+  width: 100%;
+  height: 150px;
+  object-fit: contain;
+  border-radius: 6px;
+}
+
+.card h3 {
+  font-size: 1.05rem;
+  line-height: 1.3;
+  letter-spacing: 0.5px;
+}
+
+/* Mode sombre */
+body.dark-mode .card {
+  background-color: #1e293b;
+  color: #f8fafc;
+  border-color: #334155;
+}
+
+/* Adaptation mobile */
+@media (max-width: 768px) {
+  .cards-container {
+    grid-template-columns: 1fr;
+  }
+
+  .hero h1 {
+    font-size: 1.5rem;
+  }
+}
+
+.navbar {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  padding: 14px 28px;
+}
+
+.logo {
+  font-size: 1.3rem;
+  font-weight: bold;
+  text-decoration: none;
+  color: inherit;
+  margin-right: auto;
+}
+
+/* Bouton 3 lignes (burger) */
+#burger-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 38px;
+  height: 36px;
+  font-size: 1.15rem;
+  background-color: transparent;
+  color: inherit;
+  border: 1px solid currentColor;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+/* Liste makhbiya b defaut, w tadhher ki tenzel 3al burger */
+#nav-links {
+  display: none;
+  list-style: none;
+  flex-direction: column;
+  position: absolute;
+  top: calc(100% + 8px);
+  right: 28px;
+  min-width: 170px;
+  background-color: #ffffff;
+  color: #0f172a;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  padding: 8px;
+  gap: 4px;
+  z-index: 200;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+}
+
+#nav-links.active {
+  display: flex;
+}
+
+#nav-links li a {
+  display: block;
+  padding: 9px 14px;
+  border-radius: 6px;
+  text-decoration: none;
+  color: inherit;
+  font-weight: 500;
+}
+
+#nav-links li a:hover {
+  background-color: rgba(37, 99, 235, 0.12);
+}
+
+/* Bouton Mode Sombre */
+#theme-toggle {
+  padding: 8px 14px;
+  border-radius: 6px;
+  border: 1px solid #cbd5e1;
+  background-color: #f8fafc;
+  color: #0f172a;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+/* Mode Sombre */
+body.dark-mode #nav-links {
+  background-color: #1e293b;
+  color: #f8fafc;
+  border-color: #334155;
+}
+
+body.dark-mode #nav-links li a:hover {
+  background-color: rgba(147, 197, 253, 0.14);
+}
+
+body.dark-mode #theme-toggle {
+  background-color: #1e293b;
+  color: #f8fafc;
+  border-color: #475569;
+}
+/* B defaut makhbi */
+#nav-links {
+  display: none;
+}
+
+/* Ki ttzad classe .active yodhhher */
+#nav-links.active {
+  display: flex;
+}
+
+
+/* ===== MODE CLAIR (par défaut) ===== */
+body {
+  background-color: #ffffff;
+  color: #0f172a;
+}
+
+header,
+footer {
+  background-color: #f1f5f9;
+  color: #0f172a;
+}
+
+.hero,
+.mission {
+  background-color: #ffffff;
+  color: #0f172a;
+}
+
+.card {
+  background-color: #f8fafc;
+  color: #0f172a;
+  border: 1px solid #cbd5e1;
+}
+
+/* ===== MODE SOMBRE (ki ttzad classe .dark-mode 3al body) ===== */
+body.dark-mode {
+  background-color: #0b1120;
+  color: #f8fafc;
+}
+
+body.dark-mode header,
+body.dark-mode footer {
+  background-color: #111827;
+  color: #f8fafc;
+  border-color: #1f2937;
+}
+
+body.dark-mode .hero,
+body.dark-mode .mission {
+  background-color: #0b1120;
+  color: #f8fafc;
+}
+
+body.dark-mode .card {
+  background-color: #1e293b;
+  color: #f8fafc;
+  border-color: #334155;
+}
+
+body.dark-mode h1,
+body.dark-mode h2,
+body.dark-mode h3,
+body.dark-mode p,
+body.dark-mode label {
+  color: #f8fafc;
+}
+
+body.dark-mode a {
+  color: #93c5fd;
+}
+
+body.dark-mode button,
+body.dark-mode input,
+body.dark-mode textarea,
+body.dark-mode select {
+  background-color: #1e293b;
+  color: #f8fafc;
+  border-color: #475569;
+}
+
+/* Les photos yab9aw wadhin w ma yétbadlouch */
+body.dark-mode img {
+  background-color: transparent;
+  filter: none;
+}
+
+footer {
+  display: flex;
+  justify-content: center; /* Fl west horizontalement */
+  align-items: center;     /* Fl west verticalement */
+  text-align: center;
+  padding: 16px 24px;
+  min-height: 56px;
+}
+
+footer p {
+  margin: 0 auto;
+  text-align: center;
+}

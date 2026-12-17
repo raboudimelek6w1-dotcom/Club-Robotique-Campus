@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Inscription - Club Robotique Campus</title>
+  <link rel="stylesheet" href="styleins.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header>
+    <nav class="navbar">
+      <a href="index.html" class="logo">CLUB ROBOTIQUE CAMPUS</a>
+      <ul id="nav-links">
+        <li><a href="accueil.html">Accueil</a></li>
+        <li><a href="galerie.html">Galerie</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+      <button id="theme-toggle">Mode Sombre</button>
+    </nav>
+  </header>
+
+  <main>
+    <section class="page-header">
+      <h1>INSCRIPTION AUX PORTES OUVERTES</h1>
+      <p>Remplissez ce formulaire pour réserver votre place ou rejoindre le club.</p>
+    </section>
+
+    <form id="contact-form">
+      <div>
+        <label for="nom">Nom et prénom</label>
+        <input type="text" id="nom" name="nom" required placeholder="Votre nom complet">
+      </div>
+
+      <div>
+        <label for="email">Adresse e-mail</label>
+        <input type="email" id="email" name="email" required placeholder="exemple@domaine.tn">
+      </div>
+      
+
+      <div>
+        <label for="sujet">Type d'inscription</label>
+        <select id="sujet" name="sujet">
+          <option value="portes-ouvertes">Portes ouvertes</option>
+          <option value="adhesion">Adhésion au club</option>
+          <option value="atelier">Atelier robotique</option>
+        </select>
+      </div>
+
+      <div>
+        <label for="message">Message / Remarques</label>
+        <textarea id="message" name="message" rows="4" required placeholder="Précisez votre filière ou vos questions..."></textarea>
+      </div>
+
+      <button type="submit">Valider l'inscription</button>
+      <p id="form-success" aria-live="polite"></p>
+    </form>
+  </main>
+
+  <footer>
+    <p class="copyright">&copy; 2026 - Club Robotique Campus </p>
+  </footer>
+
+</body>
+</html>

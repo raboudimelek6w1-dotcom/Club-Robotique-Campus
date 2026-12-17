@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Galerie & Projets - Club Robotique Campus</title>
+  <link rel="stylesheet" href="stylega.css">
+  <script src="script.js"></script>
+</head>
+<body>
+  <header>
+    <nav class="navbar">
+      <a href="index.html" class="logo">CLUB ROBOTIQUE CAMPUS</a>
+      <button id="burger-btn" aria-label="Menu">☰</button>
+      <ul id="nav-links">
+        <li><a href="accueil.html">Accueil</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+      <button id="theme-toggle">Mode Sombre</button>
+    </nav>
+  </header>
+
+  <main>
+    <section class="page-header">
+      <h1>NOS PROJETS ROBOTIQUE</h1>
+      <p>Découvrez les réalisations conçues et programmées par les membres du club.</p>
+      
+      <div class="filter-bar">
+        <button class="filter-btn active" data-filter="all">Tout</button>
+        <button class="filter-btn" data-filter="aerien">Aérien</button>
+        <button class="filter-btn" data-filter="mobile">Mobile</button>
+        <button class="filter-btn" data-filter="industriel">Robotique</button>
+      </div>
+    </section>
+
+    <section class="gallery-grid" id="gallery">
+      <article class="card gallery-item" data-category="aerien">
+        <img src="Wing003-Professional-Aerial-Photography-4K-HD-Video-3-Axis-Gimbal-Remote-Control-Night-Vision-Aerial-Drone.jpg" alt="Drone quadricoptère conçu par le club robotique" height="100px" width="100px">
+        <h3>DRONE</h3>
+        <p>Conception et pilotage autonome de drones quadricoptères.</p>
+      </article>
+
+      <article class="card gallery-item" data-category="mobile">
+        <img src="9.jpg" alt="Robot mobile suiveur de ligne sur circuit" height="100px" width="100px">
+        <h3>SUIVEUR DE LIGNE</h3>
+        <p>Robot mobile équipé de capteurs infrarouges haute précision.</p>
+      </article>
+
+      <article class="card gallery-item" data-category="industriel">
+        <img src="596-Bras-mecanique-4DOF-2.webp" alt="Bras robotique articulé programmable" height="100px" width="100px">
+        <h3>BRAS ROBOTIQUE</h3>
+        <p>Bras articulé à 6 axes programmé pour la manipulation d'objets.</p>
+      </article>
+    </section>
+
+    <section class="cta-banner">
+      <h2>REJOIGNEZ-NOUS AUX PORTES OUVERTES</h2>
+      <a href="inscription.html" class="btn-cta">S'inscrire maintenant</a>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-content">
+      <div class="footer-contact">
+        <h4>Contact</h4>
+        <p>Campus Espace Tech</p>
+        <p>info@campus-robotique.tn</p>
+      </div>
+    </div>
+    <p class="copyright">&copy; 2026 - Club Robotique Campus </p>
+  </footer>
+
+  
+</body>
+</html>
